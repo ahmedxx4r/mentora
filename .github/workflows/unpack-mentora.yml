@@ -3,13 +3,14 @@ name: Unpack Mentora
 on:
   push:
     branches: [main]
+    paths:
+      - ".github/workflows/unpack-mentora.yml"
 
 permissions:
   contents: write
 
 jobs:
   unpack:
-    if: ${{ !hashFiles('index.html') && hashFiles('Mentora_Vercel_READY.zip') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
