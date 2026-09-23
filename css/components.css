@@ -1,0 +1,5 @@
+.toast{position:fixed;inset-inline-end:22px;bottom:92px;background:#0a0f2e;color:#fff;padding:13px 17px;border-radius:11px;z-index:99;box-shadow:0 15px 35px #0003;font-size:13px;animation:toast .25s ease}@keyframes toast{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
+
+/* Interactive controls */
+button, .btn, input[type="submit"], input[type="button"] { cursor: pointer; }
+button:disabled, .btn:disabled { cursor: not-allowed; }

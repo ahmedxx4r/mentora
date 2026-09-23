@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Join Mentora — Mentora</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <meta name="theme-color" content="#4a35f0">
+  <script src="js/i18n.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/support.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="auth-page">
+  <a class="brand auth-brand" href="index.html" aria-label="Mentora home">
+    <img class="brand-logo logo-light" src="img/logo-horizontal.png" alt="Mentora">
+    <img class="brand-logo logo-dark" src="img/logo-horizontal-dark.png" alt="Mentora">
+  </a>
+
+  <main class="auth-card" aria-labelledby="signup-title">
+    <span class="eyebrow">JOIN THE COMMUNITY</span>
+    <h1 id="signup-title">Build your unfair advantage.</h1>
+    <p>Get access to people who've already walked the path.</p>
+
+    <form id="signupForm" novalidate>
+      <label for="signupName">Full name
+        <input id="signupName" name="name" required placeholder="Alex Morgan" autocomplete="name">
+      </label>
+      <label for="signupUser">Username
+        <input id="signupUser" name="username" required minlength="3" placeholder="Choose a username" autocomplete="username">
+      </label>
+      <label for="signupEmail">Email
+        <input id="signupEmail" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+      </label>
+      <label for="signupPassword">Password
+        <input id="signupPassword" name="password" type="password" required minlength="8" placeholder="At least 8 characters" autocomplete="new-password">
+      </label>
+      <button class="btn primary full" type="submit">Create account</button>
+    </form>
+
+    <p class="auth-bottom">Already have an account? <a href="login.html">Log in</a></p>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var form = document.getElementById('signupForm');
+      if (form) form.addEventListener('submit', fakeSignup);
+    });
+  </script>
+</body>
+</html>
