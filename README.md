@@ -1,3 +1,5 @@
+<p align="center"><img src="brand/nexlova-mark.png" alt="Nexlova" width="120"></p>
+
 # Mentora — تعلّم من التجربة
 
 Mentora منصة إرشاد (Mentorship Marketplace) في صورة نسخة أولية MVP ما زالت قيد التطوير، تربط الأشخاص الذين يواجهون مشكلة عملية بمرشدين لديهم خبرة سابقة في نفس المجال، بدل الاعتماد على محتوى نظري عام أو التخمين.
